@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "425856484516",
+    "project_id": "healthcare-app-6cdc0",
+    "storage_bucket": "healthcare-app-6cdc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425856484516:android:aeb9f749326b6717039231",
+        "android_client_info": {
+          "package_name": "com.example.authenticated_dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb7VIS1pQuzGhzaYfbzIloL-tGoGxBMdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425856484516:android:f866c6557027fbda039231",
+        "android_client_info": {
+          "package_name": "com.example.healthcare_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb7VIS1pQuzGhzaYfbzIloL-tGoGxBMdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
